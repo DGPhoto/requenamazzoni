@@ -1864,3 +1864,141 @@ button:focus {
 @media (max-width: 576px) {
     .page-header { margin-top: 100px; }
 }
+
+/* Foto pendent d'un membre de l'equip */
+.member-photo-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-lighter);
+    color: #b4bcc4;
+    font-size: 3rem;
+}
+
+/* Formulari d'alta de la pòlissa */
+.alta-section {
+    scroll-margin-top: 170px;
+    padding: 5rem 0;
+    background-color: var(--color-lighter);
+}
+.alta-form {
+    max-width: 800px;
+    margin: 2rem auto 0;
+    padding: 2.5rem;
+    background-color: var(--color-white);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
+}
+.alta-modalitat {
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+    background-color: var(--color-lighter);
+    border-left: 4px solid var(--color-primary);
+}
+.alta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+.alta-grid .wide {
+    grid-column: 1 / -1;
+}
+.alta-form label {
+    display: block;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+.alta-grid input {
+    display: block;
+    width: 100%;
+    margin-top: 0.35rem;
+    padding: 0.75rem;
+    font: inherit;
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: var(--border-radius);
+}
+.alta-form input:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 1px;
+}
+.alta-form input.error {
+    border-color: var(--color-warning);
+}
+.alta-form .field-error {
+    margin-top: 0.25rem;
+    color: #c0392b;
+    font-size: 0.85rem;
+}
+.alta-form .alta-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-top: 1rem;
+    font-weight: 400;
+}
+.alta-check input {
+    margin-top: 0.3rem;
+    flex-shrink: 0;
+}
+.alta-form button {
+    margin-top: 1.5rem;
+    font-family: inherit;
+    cursor: pointer;
+}
+.alta-form button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+.alta-trap {
+    position: absolute;
+    left: -9999px;
+}
+.form-status {
+    margin-top: 1rem;
+    font-weight: 500;
+}
+.form-status.ok { color: #1e7e46; }
+.form-status.ko { color: #c0392b; }
+
+/* Pàgines de text i blog */
+.text-page {
+    padding: 4rem 0;
+}
+.text-page .container > * {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.text-page p,
+.text-page ul,
+.text-page ol {
+    margin-bottom: 1.25rem;
+    line-height: 1.8;
+}
+.text-page ul,
+.text-page ol {
+    padding-left: 1.5rem;
+    list-style: revert;
+}
+.text-page h2 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+.post-date {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}
+.post-item {
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--color-light);
+}
+.post-item h2 {
+    margin: 0.25rem 0 0.5rem;
+}
+
+@media (max-width: 600px) {
+    .alta-grid { grid-template-columns: 1fr; }
+    .alta-form { padding: 1.5rem; }
+}

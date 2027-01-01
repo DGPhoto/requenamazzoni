@@ -39,7 +39,7 @@
                     <li><a href="index.html">Inici</a></li>
                     <li class="has-submenu"><a href="collectius.html" class="active">Col·lectius <i class="fas fa-chevron-down"></i></a>
                         <ul class="submenu">
-                            <li><a href="collectius-mossos.html">Policies Locals</a></li>
+                            <li><a href="collectius-mossos.html">Mossos d'Esquadra</a></li>
                             <li><a href="collectius-policies.html">Policies Locals</a></li>
                             <li><a href="externalitzacio.html">Sindicats</a></li>
                         </ul>
@@ -61,7 +61,7 @@
                 <li class="mobile-submenu">
                     <a href="javascript:void(0);" class="submenu-toggle">Col·lectius <i class="fas fa-chevron-down"></i></a>
                     <ul>
-                        <li><a href="collectius-mossos.html">Policies Locals</a></li>
+                        <li><a href="collectius-mossos.html">Mossos d'Esquadra</a></li>
                         <li><a href="collectius-policies.html">Policies Locals</a></li>
                         <li><a href="externalitzacio.html">Sindicats</a></li>
                     </ul>
@@ -157,6 +157,51 @@
         </div>
     </section>
 
+    <section class="alta-section" id="alta">
+        <div class="container">
+            <div class="section-header">
+                <h2>Formulari d'alta de la pòlissa</h2>
+                <p>Pòlissa d'assegurança per a membres del cos de policies locals</p>
+            </div>
+            <form class="alta-form" action="/api/form" method="post">
+                <input type="hidden" name="collectiu" value="policies">
+                <p class="alta-modalitat"><strong>Modalitat:</strong> fins a 2.500€/mes, <strong>79,90€ anuals</strong></p>
+                <div class="alta-grid">
+                    <label class="wide">Nom i cognoms
+                        <input type="text" name="nom" required autocomplete="name" maxlength="120">
+                    </label>
+                    <label>NIF / NIE
+                        <input type="text" name="nif" required maxlength="12" autocomplete="off">
+                    </label>
+                    <label>Telèfon
+                        <input type="tel" name="telefon" required autocomplete="tel" maxlength="20">
+                    </label>
+                    <label class="wide">Correu electrònic
+                        <input type="email" name="email" required autocomplete="email" maxlength="150">
+                    </label>
+                    <label class="wide">Adreça
+                        <input type="text" name="adreca" required autocomplete="street-address" maxlength="200">
+                    </label>
+                    <label>Localitat
+                        <input type="text" name="localitat" required autocomplete="address-level2" maxlength="100">
+                    </label>
+                    <label>Codi postal
+                        <input type="text" name="cp" required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" title="5 xifres">
+                    </label>
+                    <label class="wide">Localitat on treballa
+                        <input type="text" name="localitat_treball" required maxlength="100">
+                    </label>
+                </div>
+                <div class="alta-trap" aria-hidden="true"><label>Web <input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
+                <label class="alta-check"><input type="checkbox" name="privacitat" required> <span>He llegit i accepto la <a href="privacitat.html" target="_blank">política de protecció de dades</a>.</span></label>
+                <label class="alta-check"><input type="checkbox" name="comercial"> <span>Vull rebre informació sobre novetats i serveis per correu electrònic (opcional).</span></label>
+                <button type="submit" class="btn-primary">Enviar sol·licitud</button>
+                <p class="form-status" role="status"></p>
+                <p class="note">No et demanem dades bancàries en aquest formulari: el despatx es posarà en contacte amb tu per completar l'alta. Per a qualsevol dubte, truca al 93 355 49 33 o escriu a info@requenaadvocats.com.</p>
+            </form>
+        </div>
+    </section>
+
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
@@ -185,7 +230,7 @@
                 <div class="footer-links">
                     <h3>Serveis</h3>
                     <ul>
-                        <li><a href="collectius-mossos.html">Policies Locals</a></li>
+                        <li><a href="collectius-mossos.html">Mossos d'Esquadra</a></li>
                         <li><a href="collectius-policies.html">Policies Locals</a></li>
                         <li><a href="particulars.html">Particulars</a></li>
                         <li><a href="extradicions.html">Extradicions</a></li>
@@ -224,5 +269,6 @@
     </footer>
     <a href="#" class="back-to-top" id="back-to-top"><i class="fas fa-arrow-up"></i></a>
     <script src="js/scripts.js"></script>
+    <script src="js/form-alta.js"></script>
 </body>
 </html>
