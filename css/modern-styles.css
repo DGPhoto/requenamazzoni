@@ -407,7 +407,6 @@ ul, ol {
     width: 350px;
     height: 100vh;
     background-color: var(--color-white);
-    box-shadow: var(--shadow-xl);
     z-index: 1002;
     transition: var(--transition);
     overflow-y: auto;
@@ -416,6 +415,7 @@ ul, ol {
 
 .mobile-menu.open {
     right: 0;
+    box-shadow: var(--shadow-xl);
 }
 
 .close-mobile-menu {
