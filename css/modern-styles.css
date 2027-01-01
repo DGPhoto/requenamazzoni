@@ -187,15 +187,15 @@ ul, ol {
 }
 
 .btn-phone {
-    background-color: var(--color-success);
+    background-color: transparent;
     color: var(--color-white);
-    border-color: var(--color-success);
+    border-color: rgba(255, 255, 255, 0.6);
 }
 
 .btn-phone:hover {
-    background-color: #229954;
-    border-color: #229954;
-    color: var(--color-white);
+    background-color: var(--color-white);
+    border-color: var(--color-white);
+    color: var(--color-primary);
     text-decoration: none;
 }
 
@@ -863,7 +863,7 @@ ul, ol {
 /* CTA Section */
 .cta-section {
     padding: 5rem 0;
-    background: linear-gradient(135deg, var(--color-accent), var(--color-primary));
+    background-color: var(--color-secondary);
     color: var(--color-white);
     text-align: center;
 }
@@ -884,6 +884,17 @@ ul, ol {
     gap: 1rem;
     justify-content: center;
     flex-wrap: wrap;
+}
+
+.cta-section .btn-primary {
+    background-color: var(--color-light);
+    border-color: var(--color-light);
+    color: var(--color-primary);
+}
+
+.cta-section .btn-primary:hover {
+    background-color: var(--color-white);
+    border-color: var(--color-white);
 }
 
 /* Footer */
