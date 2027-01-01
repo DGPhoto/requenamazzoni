@@ -1,0 +1,8 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/requena-advocats-equip.html", "destination": "/equip.html", "permanent": false }
+  ]
+}
